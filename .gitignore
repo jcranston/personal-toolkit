@@ -1,0 +1,100 @@
+### --- Zsh & shell history / caches ---
+.zsh_history
+.zcompdump*
+.zsh_sessions
+# Powerlevel10k instant prompt cache (noisy, regenerated)
+p10k-instant-prompt-*
+# Bash & other shells (in case you add them later)
+.bash_history
+.bash_sessions
+.fish_history
+.lesshst
+.python_history
+
+### --- Env files & credentials (high risk) ---
+*.env
+.env*
+.envrc
+.netrc
+.git-credentials
+.pypirc
+.npmrc
+.pip/pip.conf
+.docker/config.json
+# Cloud/CLI auth (never commit)
+.ssh/
+.gnupg/
+.aws/
+.azure/
+.kube/
+.gcloud/
+.oci/
+.gh/ # GitHub CLI config (tokens in hosts.yml)
+# Generic keys/certs
+*.pem
+*.key
+*.p12
+*.der
+*.crt
+
+### --- OS cruft ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+### --- Editors/IDEs ---
+.vscode/
+.idea/
+*.swp
+*~
+*#.swp
+*.swo
+*.orig
+
+### --- Language/tool caches (common on dev machines) ---
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+python_env/
+
+# Node
+node_modules/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Poetry (metadata/cache; NOT your pyproject.toml)
+.poetry/
+
+# General caches
+.cache/
+tmp/
+log/
+logs/
+*.log
+
+### --- Prevent accidental large/binary drops ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.dmg
+*.iso
+
+### --- Optional: keep local-only overrides out of git ---
+.zshrc.local
